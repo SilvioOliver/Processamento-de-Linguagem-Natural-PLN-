@@ -214,3 +214,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.tomlmodelo.keras 
+
+# Keras
+*.keras
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
